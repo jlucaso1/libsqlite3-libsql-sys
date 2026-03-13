@@ -1,6 +1,10 @@
 #![expect(non_snake_case, non_camel_case_types)]
 #![cfg_attr(not(test), no_std)]
 
+// Force the linker to include turso_sqlite3 so its #[no_mangle] symbols
+// are available to resolve the extern "C" declarations in the bindings.
+extern crate turso_sqlite3;
+
 pub use self::error::*;
 
 use core::mem;
