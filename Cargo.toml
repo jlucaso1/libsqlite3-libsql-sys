@@ -1,6 +1,6 @@
 [package]
 name = "libsqlite3-sys"
-version = "0.35.0"
+version = "0.37.0"
 authors = ["The rusqlite developers"]
 edition = "2021"
 description = "Drop-in replacement for libsqlite3-sys backed by Turso (pure-Rust SQLite)"
@@ -25,4 +25,4 @@ with-asan = []
 wasm32-wasi-vfs = []
 
 [dependencies]
-turso_sqlite3 = { git = "https://github.com/jlucaso1/turso", branch = "experimental/diesel-compat" }
+turso_sqlite3 = { git = "https://github.com/tursodatabase/turso", tag = "v0.7.0-pre.9" }
